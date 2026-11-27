@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+.firebase/
+*.log
+# Material de otras materias que vive en esta carpeta
+output/
+tmp/
+tests/practica7.sql
+supabase/practica7.sql
+*.pdf
+*.pptx
+*.docx

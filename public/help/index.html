@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayuda · UTEQGram</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#3f51b5">
+  <link rel="apple-touch-icon" href="/src/images/icons/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" href="/src/images/icons/app-icon-48x48.png">
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,700" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/material-design-lite/1.3.0/material.indigo-pink.min.css">
+  <link rel="stylesheet" href="/src/css/app.css">
+  <link rel="stylesheet" href="/src/css/help.css">
+</head>
+<body>
+<div id="app">
+  <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header">
+      <div class="mdl-layout__header-row">
+        <span class="mdl-layout-title">UTEQGram</span>
+        <div class="mdl-layout-spacer"></div>
+        <span id="net-status" class="net-status" aria-live="polite"></span>
+        <nav class="mdl-navigation mdl-layout--large-screen-only">
+          <a class="mdl-navigation__link" href="/">Inicio</a>
+          <a class="mdl-navigation__link" href="/help/">Ayuda</a>
+        </nav>
+      </div>
+    </header>
+    <div class="mdl-layout__drawer">
+      <span class="mdl-layout-title">UTEQGram</span>
+      <nav class="mdl-navigation">
+        <a class="mdl-navigation__link" href="/">Inicio</a>
+        <a class="mdl-navigation__link" href="/help/">Ayuda</a>
+      </nav>
+    </div>
+    <main class="mdl-layout__content mat-typography">
+      <div class="help-content">
+        <h4>Ayuda</h4>
+        <p>UTEQGram es la red de la comunidad UTEQ para compartir momentos del campus. Funciona en el navegador y se puede instalar como app.</p>
+
+        <h5>Publicar un momento</h5>
+        <ol>
+          <li>En Inicio, toca el botón <strong>+</strong>.</li>
+          <li>Escribe un título y una ubicación.</li>
+          <li>Toca <strong>Publicar</strong>. El post aparece en el feed.</li>
+        </ol>
+
+        <h5>Usarla sin conexión</h5>
+        <ul>
+          <li>El feed que ya viste se guarda en tu dispositivo y se muestra aunque no tengas internet.</li>
+          <li>Si publicas sin conexión, el post se marca como <em>Pendiente de sincronizar</em> y se envía solo al volver la red.</li>
+          <li>El indicador de la barra superior dice si estás <em>En línea</em> o <em>Sin conexión</em>.</li>
+        </ul>
+
+        <h5>Instalar la app</h5>
+        <ul>
+          <li><strong>Android / Chrome:</strong> menú ⋮ → <em>Instalar aplicación</em>.</li>
+          <li><strong>iPhone / Safari:</strong> Compartir → <em>Agregar a pantalla de inicio</em>.</li>
+          <li><strong>Escritorio:</strong> ícono de instalar en la barra de direcciones.</li>
+        </ul>
+
+        <h5>Ver el detalle de un post</h5>
+        <p>Toca cualquier tarjeta del feed para abrir su detalle con la fecha de publicación y su estado de sincronización.</p>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="/src/js/material.min.js"></script>
+<script src="/src/js/app.js"></script>
+</body>
+</html>

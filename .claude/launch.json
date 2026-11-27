@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "uteqgram", "runtimeExecutable": "npx", "runtimeArgs": ["http-server", "public", "-c-1", "-p", "8080"], "port": 8080 }
+  ]
+}

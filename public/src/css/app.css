@@ -1,0 +1,26 @@
+.text-center {
+  text-align: center;
+}
+.draw-option {
+  padding: 16px;
+}
+.enable-notifications {
+  display: none;
+}
+
+.net-status {
+  font-size: 12px;
+  padding: 2px 10px;
+  border-radius: 12px;
+  margin-right: 12px;
+  white-space: nowrap;
+}
+.net-status.online { background: #c8e6c9; color: #1b5e20; }
+.net-status.offline { background: #ffcdd2; color: #b71c1c; }
+
+.help-content {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 24px 48px;
+}
+.help-content h5 { margin-top: 32px; }
