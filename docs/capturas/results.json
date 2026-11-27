@@ -1,0 +1,86 @@
+[
+  {
+    "id": "P01",
+    "name": "Home carga y Service Worker controla la página",
+    "ok": true,
+    "detail": "carga 2770 ms"
+  },
+  {
+    "id": "P02",
+    "name": "Manifest con display standalone e íconos 192/512",
+    "ok": true,
+    "detail": "48x48, 96x96, 144x144, 192x192, 256x256, 384x384, 512x512, 512x512 maskable"
+  },
+  {
+    "id": "P03",
+    "name": "Feed renderizado en cliente con datos remotos (Supabase)",
+    "ok": true,
+    "detail": "7 tarjetas · \"Datos remotos en vivo (Supabase)\" · En línea"
+  },
+  {
+    "id": "P04",
+    "name": "App shell precacheado (Cache Storage)",
+    "ok": true,
+    "detail": "static-v27, dynamic-v27 · 26 recursos"
+  },
+  {
+    "id": "P05",
+    "name": "Posts guardados en IndexedDB (store posts)",
+    "ok": true,
+    "detail": "7 registros"
+  },
+  {
+    "id": "P06",
+    "name": "Vista de detalle generada en cliente (#/post/:id)",
+    "ok": true,
+    "detail": "#/post/2026-11-26T02%3A43%3A49.269Z · \"hgbuhhj\""
+  },
+  {
+    "id": "P07",
+    "name": "Regreso del detalle al Home",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "id": "P08",
+    "name": "Pantalla de Ayuda",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "id": "P09",
+    "name": "Validación: no publica con campos vacíos",
+    "ok": true,
+    "detail": "\"Ingresa un título y una ubicación\""
+  },
+  {
+    "id": "P10",
+    "name": "Sin conexión: la app abre y muestra datos locales",
+    "ok": true,
+    "detail": "7 tarjetas · \"Sin conexión: mostrando datos locales (IndexedDB)\" · Sin conexión"
+  },
+  {
+    "id": "P11",
+    "name": "Indicador de conexión muestra \"Sin conexión\"",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "id": "P12",
+    "name": "Post creado offline queda en IndexedDB (sync-posts) con badge",
+    "ok": true,
+    "detail": "1 en cola"
+  },
+  {
+    "id": "P13",
+    "name": "Ruta no cacheada sin red muestra página offline",
+    "ok": true,
+    "detail": "\"Sin conexión · UTEQGram\""
+  },
+  {
+    "id": "P14",
+    "name": "Al reconectar se envía la cola y se vacía",
+    "ok": true,
+    "detail": "enviados 1 · restantes 0 · POST simulado"
+  }
+]
